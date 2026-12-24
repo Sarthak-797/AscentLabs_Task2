@@ -11,12 +11,10 @@ public class TextToolkit {
 
         String sentence = sc.nextLine();
 
-        //  Reverse the sentence
         String reversed = new StringBuilder(sentence)
                             .reverse()
                             .toString();
 
-        //  Check palindrome
         String cleaned = sentence.replaceAll("[^a-zA-Z0-9]", "")
                             .toLowerCase();
 
@@ -26,7 +24,6 @@ public class TextToolkit {
 
         boolean isPalindrome = cleaned.equals(reverseCleaned);
 
-        //  Count vowels
         int vowelCount = 0;
 
         for (int i = 0; i < sentence.length(); i++) {
@@ -40,7 +37,6 @@ public class TextToolkit {
             }
         }
 
-        //  Find the longest word
         String[] words = sentence.trim().split("\\s+");
 
         String longestWord = "";
@@ -56,9 +52,7 @@ public class TextToolkit {
             }
         }
 
-        // Display all results
         System.out.println("\n===== TEXT ANALYSIS RESULTS =====");
-
         System.out.println("Reversed Sentence: " + reversed);
 
         if (isPalindrome) {
@@ -68,7 +62,6 @@ public class TextToolkit {
         }
 
         System.out.println("Vowel Count: " + vowelCount);
-
         System.out.println("Longest Word: " + longestWord);
 
         sc.close();

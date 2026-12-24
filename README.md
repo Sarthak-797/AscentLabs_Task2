@@ -13,6 +13,7 @@ Text Toolkit is a simple Java console-based application that performs various te
 ## Technologies Used
 - Java
 - Scanner Class
+- String Handling
 
 ## Concepts Implemented
 - String Manipulation
@@ -20,8 +21,25 @@ Text Toolkit is a simple Java console-based application that performs various te
 - Conditional Statements
 - User Input Handling
 
-## How to Run
+Compile the Java file:
 ```bash
 javac TextToolkit.java
+```
+
+Run the program:
+```bash
 java TextToolkit
+```
+
+## Sample Output
+
+```text
+===== TEXT TOOLKIT =====
+Enter a sentence: this is texttoolkit which is task_2
+
+===== TEXT ANALYSIS RESULTS =====
+Reversed Sentence: 2_ksat si hcihw tikloottxet si siht
+Palindrome: No
+Vowel Count: 9
+Longest Word: texttoolkit
 ```
